@@ -1,0 +1,1373 @@
+{
+  "settings": {
+    "id": "satana-ai-comp-2026",
+    "competition_name": "AI Institute Satana Interschool AI Competition 2026â€“27",
+    "description": "A premier district-level Artificial Intelligence competition for students of Standards 8, 9, and 10 in Satana, Baglan, and Nashik district.",
+    "announcement_banner": "AI Institute Satana Interschool AI Competition 2026â€“27 â€” Registrations are now open for Standards 8, 9 & 10!",
+    "is_announcement_active": true,
+    "registration_open": "2026-11-01T00:00:00.000Z",
+    "registration_close": "2026-12-10T23:59:59.000Z",
+    "theme_round_2": "AI for Rural & Agricultural Innovation in Maharashtra",
+    "theme_round_3": "Practical AI Solutions for Everyday Village and Town Challenges",
+    "contact_email": "hr@grambytesnexus.in",
+    "contact_phone": "+91 9404905336 (Helpdesk)",
+    "contact_address": "AI Institute Satana Campus, Tilak Road, Satana, Taluka Baglan, District Nashik - 423301, Maharashtra",
+    "updated_at": "2026-11-01T08:33:54.698Z"
+  },
+  "schools": [
+    {
+      "id": "90240fff-6f4b-4401-99ec-9f8692d45472",
+      "school_name": "Maratha High School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "a90614b9-51b7-4ca2-8ef6-7582bee02b0e",
+      "school_name": "Jijamata Girls High School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "b85349b4-847d-472e-b66f-8bb4a548fbf0",
+      "school_name": "Janata Vidyalaya (V.P.N.), Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "d8ab265d-f490-4c6a-97a3-77ec128c6380",
+      "school_name": "Baglan Urdu High School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "5fa0415e-5983-4e84-a427-61801a623925",
+      "school_name": "People's Leader Pandit Dharma Patil Maratha English School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "2c486363-12ba-4fae-8ac0-af0602ca41e3",
+      "school_name": "Kilbil English Medium School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "1e40eb90-b487-42de-b646-4dcdd9fcfb9a",
+      "school_name": "Adarsh English Medium School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "db0763a3-a21a-44b8-9d0f-76fda1196137",
+      "school_name": "Blossom High School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "4aa19835-64d5-4501-8195-55b1feb87226",
+      "school_name": "Pragati Madhyamik Vidya Mandir, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "f6d16b3b-87c8-40b1-8bda-cdb490d9bb7e",
+      "school_name": "L.D. Patil Madhyamik Vidyalaya, Shivaji Nagar, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "74ca495e-dfcc-4bcd-915d-f2b66a886223",
+      "school_name": "Dodheshwar Public School, Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "cdc412b4-b89b-4ddd-a1a9-54b61da974d3",
+      "school_name": "Nampur English School, Nampur",
+      "village_or_town": "Nampur",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "780473de-1808-40f5-a8d3-95192faf8419",
+      "school_name": "New English School, Taharabad",
+      "village_or_town": "Taharabad",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "36ae5c04-62db-41dc-a352-47fcd6efb81c",
+      "school_name": "New English School, Nithane",
+      "village_or_town": "Nithane",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "a8c9f673-a9e6-4900-a270-c151529b62aa",
+      "school_name": "Janata English School, Jaykheda",
+      "village_or_town": "Jaykheda",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "a0bf3844-a9cd-4b0c-ad00-bc8324e9e4a7",
+      "school_name": "Sriram Sajan Ahire Nutan English School, Brahmangaon",
+      "village_or_town": "Brahmangaon",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "fbbee3db-cc24-4ce0-923a-3d3b217d5b1a",
+      "school_name": "Secondary School, Kersane",
+      "village_or_town": "Kersane",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "9d12e8f7-e7f6-4014-b3bf-13afa10a2cfb",
+      "school_name": "Janata Vidyalaya, Sarade",
+      "village_or_town": "Sarade",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "0ce25d76-87b6-448c-ad0d-003e1e9a2e93",
+      "school_name": "English Medium Secondary School, Araye",
+      "village_or_town": "Araye",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "id": "a581c3f4-e782-4c0f-b31d-a11a78221ecb",
+      "school_name": "Secondary School, Dangsundane",
+      "village_or_town": "Dangsundane",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_user_id": null,
+      "coordinator_name": "",
+      "coordinator_email": "",
+      "coordinator_phone": "",
+      "logo_url": "",
+      "created_at": "2026-11-26T12:31:27.741766+00:00",
+      "updated_at": "2026-11-26T12:31:27.741766+00:00"
+    },
+    {
+      "school_name": "Maratha High School , Satana",
+      "village_or_town": "Satana",
+      "taluka": "Baglan",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "verification_status": "verified",
+      "coordinator_name": "Shri.R.K.Patil",
+      "coordinator_email": "techrevolutee@gmail.com",
+      "coordinator_phone": "+917058790153",
+      "logo_url": "registered",
+      "id": "school-1797754383071",
+      "created_at": "2026-12-20T08:13:03.071Z",
+      "updated_at": "2026-12-20T08:13:03.071Z"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "round-1",
+      "round_number": 1,
+      "title": "ROUND 1 â€” GENERAL AI QUIZ",
+      "title_mr": "à¤«à¥‡à¤°à¥€ à¥§ â€” à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ à¤•à¥ƒà¤¤à¥à¤°à¤¿à¤® à¤¬à¥à¤¦à¥à¤§à¤¿à¤®à¤¤à¥à¤¤à¤¾ (AI) à¤•à¥à¤µà¤¿à¤",
+      "title_hi": "à¤šà¤°à¤£ 1 â€” à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ à¤†à¤°à¥à¤Ÿà¤¿à¤«à¤¿à¤¶à¤¿à¤¯à¤² à¤‡à¤‚à¤Ÿà¥‡à¤²à¤¿à¤œà¥‡à¤‚à¤¸ (AI) à¤•à¥à¤µà¤¿à¤œà¤¼",
+      "format": "Online timed quiz (Multiple choice)",
+      "focus": "AI fundamentals, logical reasoning, AI applications, and digital awareness",
+      "description": "A structured online multiple-choice evaluation testing awareness of Artificial Intelligence, how computers learn from data, everyday AI applications, and basic logic.",
+      "scheduled_date": "15 December 2026",
+      "result_date": "22 December 2026",
+      "deadline_at": "2026-12-15T18:00:00.000Z",
+      "round_status": "open",
+      "max_marks": 30,
+      "instructions": [
+        "The quiz contains 10 questions carrying 3 marks each (Total 30 marks).",
+        "You will have 15 minutes to complete and submit the quiz.",
+        "Questions cover AI basics, computer vision, speech recognition, machine learning ideas, and responsible tech usage.",
+        "Once started, the countdown timer cannot be paused.",
+        "Ensure a steady internet connection before clicking \"Start Quiz\". Answers are automatically auto-saved."
+      ]
+    },
+    {
+      "id": "round-2",
+      "round_number": 2,
+      "title": "ROUND 2 â€” AI IMAGE GENERATION",
+      "title_mr": "à¤«à¥‡à¤°à¥€ à¥¨ â€” AI à¤ªà¥à¤°à¤¤à¤¿à¤®à¤¾ à¤¨à¤¿à¤°à¥à¤®à¤¿à¤¤à¥€ à¤†à¤µà¥à¤¹à¤¾à¤¨",
+      "title_hi": "à¤šà¤°à¤£ 2 â€” AI à¤‡à¤®à¥‡à¤œ à¤œà¥‡à¤¨à¤°à¥‡à¤¶à¤¨ à¤šà¥à¤¨à¥Œà¤¤à¥€",
+      "format": "Online creative prompt challenge & artwork submission",
+      "focus": "Creativity, prompt writing, AI-assisted image creation, and responsible AI use",
+      "description": "Students explore prompt engineering by generating an original visual artwork using free or accessible AI image generators, explaining their prompt engineering process and theme relevance.",
+      "scheduled_date": "28 December 2026",
+      "result_date": "3 January 2027",
+      "deadline_at": "2026-12-28T23:59:59.000Z",
+      "round_status": "upcoming",
+      "max_marks": 50,
+      "instructions": [
+        "Use any safe, child-friendly AI image generation tool (e.g., Bing Image Creator / DALL-E, Canva Magic Media, Adobe Firefly, Craiyon).",
+        "The theme is: \"AI for Rural & Agricultural Innovation in Maharashtra\".",
+        "Submit the generated image (PNG/JPEG/WebP, max 5MB).",
+        "Provide the exact prompt text used to generate the image.",
+        "Write a brief 100-200 word explanation describing your creative vision and how the image illustrates the theme.",
+        "Adhere strictly to child safety and ethical guidelines: no offensive or inappropriate content."
+      ]
+    },
+    {
+      "id": "round-3",
+      "round_number": 3,
+      "title": "ROUND 3 â€” AI CONCEPT CHALLENGE",
+      "title_mr": "à¤«à¥‡à¤°à¥€ à¥© â€” AI à¤¸à¤‚à¤•à¤²à¥à¤ªà¤¨à¤¾ à¤†à¤µà¥à¤¹à¤¾à¤¨ à¤µ à¤®à¤¹à¤¾à¤…à¤‚à¤¤à¤¿à¤® à¤«à¥‡à¤°à¥€",
+      "title_hi": "à¤šà¤°à¤£ 3 â€” AI à¤•à¥‰à¤¨à¥à¤¸à¥‡à¤ªà¥à¤Ÿ à¤šà¥à¤¨à¥Œà¤¤à¥€ à¤à¤µà¤‚ à¤—à¥à¤°à¥ˆà¤‚à¤¡ à¤«à¤¿à¤¨à¤¾à¤²à¥‡",
+      "format": "Structured concept proposal, jury evaluation & Grand Finale presentation",
+      "focus": "Identifying real-world problems and proposing practical AI-based solutions",
+      "description": "Finalists identify a genuine real-world issue in their local community, school, or agriculture in Nashik district, and propose an innovative, ethical, and feasible AI-powered solution.",
+      "scheduled_date": "10 January 2027 (Concept Submission)",
+      "result_date": "15 January 2027 (Grand Finale)",
+      "deadline_at": "2027-01-10T23:59:59.000Z",
+      "round_status": "upcoming",
+      "max_marks": 100,
+      "instructions": [
+        "Identify a real-world problem in education, smart agriculture (onion/grape farming in Nashik/Baglan), rural healthcare, water conservation, or civic life.",
+        "Formulate a structured AI solution addressing problem definition, target users, data inputs, proposed AI method, impact, and safety/ethics.",
+        "Maximum word count: 800 words.",
+        "Optional supporting flowcharts, diagrams, or slides (PDF, max 10MB) can be uploaded.",
+        "Top qualifying students will be invited to the Grand Finale on 15 January 2027 to present their concept to the panel of judges."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "round_id": "round-1",
+      "question_text": "What does \"AI\" stand for in modern computer science?",
+      "question_text_mr": "à¤¸à¤‚à¤—à¤£à¤• à¤¶à¤¾à¤¸à¥à¤¤à¥à¤°à¤¾à¤¤ \"AI\" à¤šà¤¾ à¤ªà¥‚à¤°à¥à¤£ à¤…à¤°à¥à¤¥ à¤•à¤¾à¤¯ à¤†à¤¹à¥‡?",
+      "question_text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤µà¤¿à¤œà¥à¤žà¤¾à¤¨ à¤®à¥‡à¤‚ \"AI\" à¤•à¤¾ à¤ªà¥‚à¤°à¥à¤£ à¤°à¥‚à¤ª à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Automated Internet",
+          "text_mr": "à¤‘à¤Ÿà¥‹à¤®à¥‡à¤Ÿà¥‡à¤¡ à¤‡à¤‚à¤Ÿà¤°à¤¨à¥‡à¤Ÿ",
+          "text_hi": "à¤‘à¤Ÿà¥‹à¤®à¥‡à¤Ÿà¥‡à¤¡ à¤‡à¤‚à¤Ÿà¤°à¤¨à¥‡à¤Ÿ"
+        },
+        {
+          "id": "opt_2",
+          "text": "Artificial Intelligence",
+          "text_mr": "à¤†à¤°à¥à¤Ÿà¤¿à¤«à¤¿à¤¶à¤¿à¤¯à¤² à¤‡à¤‚à¤Ÿà¥‡à¤²à¤¿à¤œà¤¨à¥à¤¸ (à¤•à¥ƒà¤¤à¥à¤°à¤¿à¤® à¤¬à¥à¤¦à¥à¤§à¤¿à¤®à¤¤à¥à¤¤à¤¾)",
+          "text_hi": "à¤†à¤°à¥à¤Ÿà¤¿à¤«à¤¿à¤¶à¤¿à¤¯à¤² à¤‡à¤‚à¤Ÿà¥‡à¤²à¤¿à¤œà¥‡à¤‚à¤¸ (à¤•à¥ƒà¤¤à¥à¤°à¤¿à¤® à¤¬à¥à¤¦à¥à¤§à¤¿à¤®à¤¤à¥à¤¤à¤¾)"
+        },
+        {
+          "id": "opt_3",
+          "text": "Advanced Information",
+          "text_mr": "à¤…â€à¥…à¤¡à¤µà¥à¤¹à¤¾à¤¨à¥à¤¸à¥à¤¡ à¤‡à¤¨à¥à¤«à¥‰à¤°à¥à¤®à¥‡à¤¶à¤¨",
+          "text_hi": "à¤à¤¡à¤µà¤¾à¤‚à¤¸à¥à¤¡ à¤‡à¤‚à¤«à¥‰à¤°à¥à¤®à¥‡à¤¶à¤¨"
+        },
+        {
+          "id": "opt_4",
+          "text": "Algorithmic Interface",
+          "text_mr": "à¤…à¤²à¥à¤—à¥‹à¤°à¤¿à¤¥à¤®à¤¿à¤• à¤‡à¤‚à¤Ÿà¤°à¤«à¥‡à¤¸",
+          "text_hi": "à¤à¤²à¥à¤—à¥‹à¤°à¤¿à¤¥à¤®à¤¿à¤• à¤‡à¤‚à¤Ÿà¤°à¤«à¤¼à¥‡à¤¸"
+        }
+      ],
+      "correct_answer": [
+        "opt_2"
+      ],
+      "marks": 3,
+      "display_order": 1,
+      "explanation": "AI stands for Artificial Intelligence â€” computer systems capable of performing tasks that typically require human intelligence.",
+      "is_published": true
+    },
+    {
+      "id": "q2",
+      "round_id": "round-1",
+      "question_text": "Which branch of AI focuses on enabling computers to understand and process human languages like Marathi, Hindi, and English?",
+      "question_text_mr": "à¤®à¤°à¤¾à¤ à¥€, à¤¹à¤¿à¤‚à¤¦à¥€ à¤†à¤£à¤¿ à¤‡à¤‚à¤—à¥à¤°à¤œà¥€ à¤¯à¤¾à¤‚à¤¸à¤¾à¤°à¤–à¥à¤¯à¤¾ à¤®à¤¾à¤¨à¤µà¥€ à¤­à¤¾à¤·à¤¾ à¤¸à¤®à¤œà¥‚à¤¨ à¤˜à¥‡à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤†à¤£à¤¿ à¤ªà¥à¤°à¤•à¥à¤°à¤¿à¤¯à¤¾ à¤•à¤°à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ AI à¤šà¥€ à¤•à¥‹à¤£à¤¤à¥€ à¤¶à¤¾à¤–à¤¾ à¤•à¤¾à¤°à¥à¤¯ à¤•à¤°à¤¤à¥‡?",
+      "question_text_hi": "à¤®à¤°à¤¾à¤ à¥€, à¤¹à¤¿à¤‚à¤¦à¥€ à¤”à¤° à¤…à¤‚à¤—à¥à¤°à¥‡à¤œà¥€ à¤œà¥ˆà¤¸à¥€ à¤®à¤¾à¤¨à¤µ à¤­à¤¾à¤·à¤¾à¤“à¤‚ à¤•à¥‹ à¤¸à¤®à¤à¤¨à¥‡ à¤”à¤° à¤¸à¤‚à¤¸à¤¾à¤§à¤¿à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ AI à¤•à¥€ à¤•à¥Œà¤¨ à¤¸à¥€ à¤¶à¤¾à¤–à¤¾ à¤•à¤¾à¤® à¤•à¤°à¤¤à¥€ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Natural Language Processing (NLP)",
+          "text_mr": "à¤¨à¥…à¤šà¤°à¤² à¤²à¤à¤—à¥à¤µà¥‡à¤œ à¤ªà¥à¤°à¥‹à¤¸à¥‡à¤¸à¤¿à¤‚à¤— (NLP)",
+          "text_hi": "à¤¨à¥‡à¤šà¥à¤°à¤² à¤²à¥ˆà¤‚à¤—à¥à¤µà¥‡à¤œ à¤ªà¥à¤°à¥‹à¤¸à¥‡à¤¸à¤¿à¤‚à¤— (NLP)"
+        },
+        {
+          "id": "opt_2",
+          "text": "Computer Vision",
+          "text_mr": "à¤•à¥‰à¤®à¥à¤ªà¥à¤¯à¥à¤Ÿà¤° à¤µà¥à¤¹à¤¿à¤œà¤¨",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤µà¤¿à¤œà¤¼à¤¨"
+        },
+        {
+          "id": "opt_3",
+          "text": "Robotic Motion",
+          "text_mr": "à¤°à¥‹à¤¬à¥‹à¤Ÿà¤¿à¤• à¤®à¥‹à¤¶à¤¨",
+          "text_hi": "à¤°à¥‹à¤¬à¥‹à¤Ÿà¤¿à¤• à¤®à¥‹à¤¶à¤¨"
+        },
+        {
+          "id": "opt_4",
+          "text": "Quantum Cryptography",
+          "text_mr": "à¤•à¥à¤µà¤¾à¤‚à¤Ÿà¤® à¤•à¥à¤°à¤¿à¤ªà¥à¤Ÿà¥‹à¤—à¥à¤°à¤¾à¤«à¥€",
+          "text_hi": "à¤•à¥à¤µà¤¾à¤‚à¤Ÿà¤® à¤•à¥à¤°à¤¿à¤ªà¥à¤Ÿà¥‹à¤—à¥à¤°à¤¾à¤«à¥€"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 2,
+      "explanation": "Natural Language Processing (NLP) enables machines to read, decipher, and make sense of human languages.",
+      "is_published": true
+    },
+    {
+      "id": "q3",
+      "round_id": "round-1",
+      "question_text": "How can an AI model help farmers in Nashik district inspect grape and onion crops?",
+      "question_text_mr": "à¤¨à¤¾à¤¶à¤¿à¤• à¤œà¤¿à¤²à¥à¤¹à¥à¤¯à¤¾à¤¤à¥€à¤² à¤¶à¥‡à¤¤à¤•à¤±à¥à¤¯à¤¾à¤‚à¤¨à¤¾ à¤¦à¥à¤°à¤¾à¤•à¥à¤· à¤†à¤£à¤¿ à¤•à¤¾à¤‚à¤¦à¤¾ à¤ªà¤¿à¤•à¤¾à¤‚à¤šà¥€ à¤¤à¤ªà¤¾à¤¸à¤£à¥€ à¤•à¤°à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ AI à¤®à¥‰à¤¡à¥‡à¤² à¤•à¤¶à¥€ à¤®à¤¦à¤¤ à¤•à¤°à¥‚ à¤¶à¤•à¤¤à¥‡?",
+      "question_text_hi": "à¤¨à¤¾à¤¸à¤¿à¤• à¤œà¤¿à¤²à¥‡ à¤•à¥‡ à¤•à¤¿à¤¸à¤¾à¤¨à¥‹à¤‚ à¤•à¥‹ à¤…à¤‚à¤—à¥‚à¤° à¤”à¤° à¤ªà¥à¤¯à¤¾à¤œ à¤•à¥€ à¤«à¤¸à¤²à¥‹à¤‚ à¤•à¤¾ à¤¨à¤¿à¤°à¥€à¤•à¥à¤·à¤£ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ AI à¤®à¥‰à¤¡à¤² à¤•à¥ˆà¤¸à¥‡ à¤®à¤¦à¤¦ à¤•à¤° à¤¸à¤•à¤¤à¤¾ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "By manually harvesting crops using traditional tools",
+          "text_mr": "à¤ªà¤¾à¤°à¤‚à¤ªà¤°à¤¿à¤• à¤¸à¤¾à¤§à¤¨à¤¾à¤‚à¤¨à¥€ à¤ªà¤¿à¤•à¤¾à¤‚à¤šà¥€ à¤®à¤¶à¤¾à¤—à¤¤ à¤•à¤°à¥‚à¤¨",
+          "text_hi": "à¤ªà¤¾à¤°à¤‚à¤ªà¤°à¤¿à¤• à¤”à¤œà¤¾à¤°à¥‹à¤‚ à¤¸à¥‡ à¤«à¤¸à¤² à¤•à¤¾à¤Ÿà¤•à¤°"
+        },
+        {
+          "id": "opt_2",
+          "text": "By analyzing leaf photos taken on smartphones to detect crop diseases early",
+          "text_mr": "à¤¸à¥à¤®à¤¾à¤°à¥à¤Ÿà¤«à¥‹à¤¨à¤µà¤° à¤ªà¤¾à¤¨à¤¾à¤‚à¤šà¥‡ à¤«à¥‹à¤Ÿà¥‹ à¤¤à¤ªà¤¾à¤¸à¥‚à¤¨ à¤°à¥‹à¤—à¤¾à¤‚à¤šà¥‡ à¤²à¤µà¤•à¤° à¤¨à¤¿à¤¦à¤¾à¤¨ à¤•à¤°à¥‚à¤¨",
+          "text_hi": "à¤¸à¥à¤®à¤¾à¤°à¥à¤Ÿà¤«à¤¼à¥‹à¤¨ à¤¸à¥‡ à¤ªà¤¤à¥à¤¤à¥‹à¤‚ à¤•à¥€ à¤¤à¤¸à¥à¤µà¥€à¤°à¥‹à¤‚ à¤•à¤¾ à¤µà¤¿à¤¶à¥à¤²à¥‡à¤·à¤£ à¤•à¤° à¤«à¤¸à¤² à¤°à¥‹à¤—à¥‹à¤‚ à¤•à¥€ à¤ªà¤¹à¤šà¤¾à¤¨ à¤•à¤°à¤•à¥‡"
+        },
+        {
+          "id": "opt_3",
+          "text": "By controlling rainfall directly from satellites",
+          "text_mr": "à¤‰à¤ªà¤—à¥à¤°à¤¹à¤¾à¤µà¤°à¥‚à¤¨ à¤¥à¥‡à¤Ÿ à¤ªà¤¾à¤Šà¤¸ à¤ªà¤¾à¤¡à¥‚à¤¨",
+          "text_hi": "à¤‰à¤ªà¤—à¥à¤°à¤¹ à¤¸à¥‡ à¤¸à¥€à¤§à¥‡ à¤¬à¤¾à¤°à¤¿à¤¶ à¤•à¤°à¤µà¤¾à¤•à¤°"
+        },
+        {
+          "id": "opt_4",
+          "text": "By replacing the requirement of sunlight",
+          "text_mr": "à¤¸à¥‚à¤°à¥à¤¯à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¾à¤šà¥€ à¤—à¤°à¤œ à¤ªà¥‚à¤°à¥à¤£à¤ªà¤£à¥‡ à¤¨à¤·à¥à¤Ÿ à¤•à¤°à¥‚à¤¨",
+          "text_hi": "à¤¸à¥‚à¤°à¥à¤¯ à¤•à¥‡ à¤ªà¥à¤°à¤•à¤¾à¤¶ à¤•à¥€ à¤†à¤µà¤¶à¥à¤¯à¤•à¤¤à¤¾ à¤¸à¤®à¤¾à¤ªà¥à¤¤ à¤•à¤°à¤•à¥‡"
+        }
+      ],
+      "correct_answer": [
+        "opt_2"
+      ],
+      "marks": 3,
+      "display_order": 3,
+      "explanation": "Computer Vision allows AI algorithms to recognize early signs of fungal diseases, pests, or nutrient deficiencies from photos.",
+      "is_published": true
+    },
+    {
+      "id": "q4",
+      "round_id": "round-1",
+      "question_text": "What is a \"prompt\" in the context of generative AI tools like ChatGPT or Midjourney?",
+      "question_text_mr": "à¤œà¤¨à¤°à¥‡à¤Ÿà¤¿à¤µà¥à¤¹ AI à¤šà¥à¤¯à¤¾ à¤¸à¤‚à¤¦à¤°à¥à¤­à¤¾à¤¤ \"à¤ªà¥à¤°à¥‰à¤®à¥à¤ªà¥à¤Ÿ\" (Prompt) à¤®à¥à¤¹à¤£à¤œà¥‡ à¤•à¤¾à¤¯?",
+      "question_text_hi": "à¤œà¤¨à¤°à¥‡à¤Ÿà¤¿à¤µ AI à¤Ÿà¥‚à¤²à¥à¤¸ à¤•à¥‡ à¤¸à¤‚à¤¦à¤°à¥à¤­ à¤®à¥‡à¤‚ \"à¤ªà¥à¤°à¥‰à¤®à¥à¤ªà¥à¤Ÿ\" (Prompt) à¤•à¤¾ à¤•à¥à¤¯à¤¾ à¤…à¤°à¥à¤¥ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "A hardware cable connected to the computer",
+          "text_mr": "à¤¸à¤‚à¤—à¤£à¤•à¤¾à¤²à¤¾ à¤œà¥‹à¤¡à¤²à¥‡à¤²à¥€ à¤¹à¤¾à¤°à¥à¤¡à¤µà¥‡à¤…à¤° à¤•à¥‡à¤¬à¤²",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤¸à¥‡ à¤œà¥à¤¡à¤¼à¤¾ à¤à¤• à¤¹à¤¾à¤°à¥à¤¡à¤µà¥‡à¤¯à¤° à¤•à¥‡à¤¬à¤²"
+        },
+        {
+          "id": "opt_2",
+          "text": "The natural language instruction or query given to guide the AI model",
+          "text_mr": "AI à¤®à¥‰à¤¡à¥‡à¤²à¤²à¤¾ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨ à¤•à¤°à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤¦à¤¿à¤²à¥‡à¤²à¥€ à¤®à¤œà¤•à¥‚à¤° à¤¸à¥‚à¤šà¤¨à¤¾ à¤•à¤¿à¤‚à¤µà¤¾ à¤ªà¥à¤°à¤¶à¥à¤¨",
+          "text_hi": "AI à¤®à¥‰à¤¡à¤² à¤•à¥‹ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶ à¤¯à¤¾ à¤ªà¥à¤°à¤¶à¥à¤¨"
+        },
+        {
+          "id": "opt_3",
+          "text": "The battery level of a robot",
+          "text_mr": "à¤°à¥‹à¤¬à¥‹à¤Ÿà¤šà¥à¤¯à¤¾ à¤¬à¥…à¤Ÿà¤°à¥€à¤šà¥€ à¤ªà¤¾à¤¤à¤³à¥€",
+          "text_hi": "à¤°à¥‹à¤¬à¥‹à¤Ÿ à¤•à¤¾ à¤¬à¥ˆà¤Ÿà¤°à¥€ à¤¸à¥à¤¤à¤°"
+        },
+        {
+          "id": "opt_4",
+          "text": "A type of computer screen resolution",
+          "text_mr": "à¤¸à¤‚à¤—à¤£à¤• à¤¸à¥à¤•à¥à¤°à¥€à¤¨à¤šà¤¾ à¤à¤• à¤°à¤¿à¤à¥‹à¤²à¥à¤¯à¥‚à¤¶à¤¨ à¤ªà¥à¤°à¤•à¤¾à¤°",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤•à¤¾ à¤°à¥‡à¤œà¥‹à¤²à¥à¤¯à¥‚à¤¶à¤¨"
+        }
+      ],
+      "correct_answer": [
+        "opt_2"
+      ],
+      "marks": 3,
+      "display_order": 4,
+      "explanation": "A prompt is the written instruction or description provided by a user to instruct the generative AI what to write, design, or solve.",
+      "is_published": true
+    },
+    {
+      "id": "q5",
+      "round_id": "round-1",
+      "question_text": "Which of the following is an essential ethical practice when using Artificial Intelligence?",
+      "question_text_mr": "à¤•à¥ƒà¤¤à¥à¤°à¤¿à¤® à¤¬à¥à¤¦à¥à¤§à¤¿à¤®à¤¤à¥à¤¤à¤¾ (AI) à¤µà¤¾à¤ªà¤°à¤¤à¤¾à¤¨à¤¾ à¤–à¤¾à¤²à¥€à¤²à¤ªà¥ˆà¤•à¥€ à¤•à¥‹à¤£à¤¤à¥€ à¤¨à¥ˆà¤¤à¤¿à¤• à¤ªà¤¦à¥à¤§à¤¤ à¤…à¤¤à¥à¤¯à¤‚à¤¤ à¤®à¤¹à¤¤à¥à¤¤à¥à¤µà¤¾à¤šà¥€ à¤†à¤¹à¥‡?",
+      "question_text_hi": "à¤†à¤°à¥à¤Ÿà¤¿à¤«à¤¿à¤¶à¤¿à¤¯à¤² à¤‡à¤‚à¤Ÿà¥‡à¤²à¤¿à¤œà¥‡à¤‚à¤¸ (AI) à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¤¤à¥‡ à¤¸à¤®à¤¯ à¤¨à¤¿à¤®à¥à¤¨à¤²à¤¿à¤–à¤¿à¤¤ à¤®à¥‡à¤‚ à¤¸à¥‡ à¤•à¥Œà¤¨ à¤¸à¤¾ à¤¨à¥ˆà¤¤à¤¿à¤• à¤…à¤­à¥à¤¯à¤¾à¤¸ à¤†à¤µà¤¶à¥à¤¯à¤• à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Sharing classmates' private photos and passwords with AI without consent",
+          "text_mr": "à¤¸à¤‚à¤®à¤¤à¥€à¤¶à¤¿à¤µà¤¾à¤¯ à¤®à¤¿à¤¤à¥à¤°à¤¾à¤‚à¤šà¥‡ à¤–à¤¾à¤œà¤—à¥€ à¤«à¥‹à¤Ÿà¥‹ à¤†à¤£à¤¿ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ AI à¤¸à¥‹à¤¬à¤¤ à¤¶à¥‡à¤…à¤° à¤•à¤°à¤£à¥‡",
+          "text_hi": "à¤¸à¤¹à¤®à¤¤à¤¿ à¤•à¥‡ à¤¬à¤¿à¤¨à¤¾ à¤¸à¤¹à¤ªà¤¾à¤ à¤¿à¤¯à¥‹à¤‚ à¤•à¥€ à¤¨à¤¿à¤œà¥€ à¤¤à¤¸à¥à¤µà¥€à¤°à¥‡à¤‚ à¤”à¤° à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ AI à¤•à¥‹ à¤¦à¥‡à¤¨à¤¾"
+        },
+        {
+          "id": "opt_2",
+          "text": "Respecting user privacy, avoiding bias, and using AI responsibly for constructive learning",
+          "text_mr": "à¤µà¤¾à¤ªà¤°à¤•à¤°à¥à¤¤à¥à¤¯à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤—à¥‹à¤ªà¤¨à¥€à¤¯à¤¤à¥‡à¤šà¤¾ à¤†à¤¦à¤° à¤•à¤°à¤£à¥‡, à¤ªà¤•à¥à¤·à¤ªà¤¾à¤¤ à¤Ÿà¤¾à¤³à¤£à¥‡ à¤†à¤£à¤¿ à¤µà¤¿à¤§à¤¾à¤¯à¤• à¤¶à¤¿à¤•à¥à¤·à¤£à¤¾à¤¸à¤¾à¤ à¥€ à¤œà¤¬à¤¾à¤¬à¤¦à¤¾à¤°à¥€à¤¨à¥‡ à¤µà¤¾à¤ªà¤° à¤•à¤°à¤£à¥‡",
+          "text_hi": "à¤‰à¤ªà¤¯à¥‹à¤—à¤•à¤°à¥à¤¤à¤¾ à¤—à¥‹à¤ªà¤¨à¥€à¤¯à¤¤à¤¾ à¤•à¤¾ à¤¸à¤®à¥à¤®à¤¾à¤¨ à¤•à¤°à¤¨à¤¾, à¤ªà¥‚à¤°à¥à¤µà¤¾à¤—à¥à¤°à¤¹ à¤¸à¥‡ à¤¬à¤šà¤¨à¤¾ à¤”à¤° à¤œà¤¿à¤®à¥à¤®à¥‡à¤¦à¤¾à¤° à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¤¨à¤¾"
+        },
+        {
+          "id": "opt_3",
+          "text": "Copying someone else's project completely and claiming it as original work",
+          "text_mr": "à¤¦à¥à¤¸à¤±à¥à¤¯à¤¾à¤šà¤¾ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤ªà¥à¤°à¤•à¤²à¥à¤ª à¤•à¥‰à¤ªà¥€ à¤•à¤°à¥‚à¤¨ à¤¸à¥à¤µà¤¤à¤ƒà¤šà¤¾ à¤…à¤¸à¤²à¥à¤¯à¤¾à¤šà¤¾ à¤¦à¤¾à¤µà¤¾ à¤•à¤°à¤£à¥‡",
+          "text_hi": "à¤¦à¥‚à¤¸à¤°à¥‡ à¤•à¤¾ à¤ªà¥à¤°à¥‹à¤œà¥‡à¤•à¥à¤Ÿ à¤¨à¤•à¤² à¤•à¤°à¤•à¥‡ à¤‰à¤¸à¥‡ à¤…à¤ªà¤¨à¤¾ à¤¬à¤¤à¤¾à¤¨à¤¾"
+        },
+        {
+          "id": "opt_4",
+          "text": "Generating deceptive or harmful misinformation",
+          "text_mr": "à¤¦à¤¿à¤¶à¤¾à¤­à¥‚à¤² à¤•à¤°à¤£à¤¾à¤°à¥€ à¤†à¤£à¤¿ à¤–à¥‹à¤Ÿà¥€ à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤ªà¤¸à¤°à¤µà¤£à¥‡",
+          "text_hi": "à¤­à¥à¤°à¤¾à¤®à¤• à¤¯à¤¾ à¤¨à¥à¤•à¤¸à¤¾à¤¨à¤¦à¥‡à¤¹ à¤—à¤²à¤¤ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤‰à¤¤à¥à¤ªà¤¨à¥à¤¨ à¤•à¤°à¤¨à¤¾"
+        }
+      ],
+      "correct_answer": [
+        "opt_2"
+      ],
+      "marks": 3,
+      "display_order": 5,
+      "explanation": "Responsible AI ethics prioritize privacy protection, fairness, human safety, and honesty in attribution.",
+      "is_published": true
+    },
+    {
+      "id": "q6",
+      "round_id": "round-1",
+      "question_text": "In Machine Learning, what is \"training data\"?",
+      "question_text_mr": "à¤®à¤¶à¥€à¤¨ à¤²à¤°à¥à¤¨à¤¿à¤‚à¤—à¤®à¤§à¥à¤¯à¥‡ \"à¤ªà¥à¤°à¤¶à¤¿à¤•à¥à¤·à¤£ à¤¡à¥‡à¤Ÿà¤¾\" (Training Data) à¤®à¥à¤¹à¤£à¤œà¥‡ à¤•à¤¾à¤¯?",
+      "question_text_hi": "à¤®à¤¶à¥€à¤¨ à¤²à¤°à¥à¤¨à¤¿à¤‚à¤— à¤®à¥‡à¤‚ \"à¤Ÿà¥à¤°à¥‡à¤¨à¤¿à¤‚à¤— à¤¡à¥‡à¤Ÿà¤¾\" (Training Data) à¤•à¥à¤¯à¤¾ à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "The dataset of examples and facts provided to an algorithm so it can learn patterns",
+          "text_mr": "à¤…à¤²à¥à¤—à¥‹à¤°à¤¿à¤¦à¤®à¤²à¤¾ à¤¨à¤®à¥à¤¨à¥‡ à¤†à¤£à¤¿ à¤¨à¤¿à¤¯à¤® à¤¶à¤¿à¤•à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤¦à¤¿à¤²à¥‡à¤²à¤¾ à¤‰à¤¦à¤¾à¤¹à¤°à¤£à¤¾à¤‚à¤šà¤¾ à¤¡à¥‡à¤Ÿà¤¾à¤¸à¤‚à¤š",
+          "text_hi": "à¤à¤²à¥à¤—à¥‹à¤°à¤¿à¤¦à¤® à¤•à¥‹ à¤ªà¥ˆà¤Ÿà¤°à¥à¤¨ à¤¸à¥€à¤–à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤ªà¥à¤°à¤¦à¤¾à¤¨ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤‰à¤¦à¤¾à¤¹à¤°à¤£à¥‹à¤‚ à¤•à¤¾ à¤¡à¥‡à¤Ÿà¤¾à¤¸à¥‡à¤Ÿ"
+        },
+        {
+          "id": "opt_2",
+          "text": "The electricity bill of the computer lab",
+          "text_mr": "à¤¸à¤‚à¤—à¤£à¤• à¤ªà¥à¤°à¤¯à¥‹à¤—à¤¶à¤¾à¤³à¥‡à¤šà¥‡ à¤µà¥€à¤œ à¤¬à¤¿à¤²",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤²à¥ˆà¤¬ à¤•à¤¾ à¤¬à¤¿à¤œà¤²à¥€ à¤¬à¤¿à¤²"
+        },
+        {
+          "id": "opt_3",
+          "text": "Physical sports exercises done by programmers",
+          "text_mr": "à¤ªà¥à¤°à¥‹à¤—à¥à¤°à¤¾à¤®à¤°à¤¨à¥‡ à¤•à¥‡à¤²à¥‡à¤²à¥‡ à¤¶à¤¾à¤°à¥€à¤°à¤¿à¤• à¤µà¥à¤¯à¤¾à¤¯à¤¾à¤®",
+          "text_hi": "à¤ªà¥à¤°à¥‹à¤—à¥à¤°à¤¾à¤®à¤° à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤µà¥à¤¯à¤¾à¤¯à¤¾à¤®"
+        },
+        {
+          "id": "opt_4",
+          "text": "A printed syllabus book",
+          "text_mr": "à¤›à¤¾à¤ªà¥€à¤² à¤…à¤­à¥à¤¯à¤¾à¤¸à¤•à¥à¤°à¤® à¤ªà¥à¤¸à¥à¤¤à¤•",
+          "text_hi": "à¤®à¥à¤¦à¥à¤°à¤¿à¤¤ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤ªà¥à¤¸à¥à¤¤à¤•"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 6,
+      "explanation": "Training data consists of sample inputs and outputs that an algorithm studies to learn how to make predictions on new data.",
+      "is_published": true
+    },
+    {
+      "id": "q7",
+      "round_id": "round-1",
+      "question_text": "Which technology allows a driverless electric vehicle to detect pedestrians, road signs, and obstacles?",
+      "question_text_mr": "à¤šà¤¾à¤²à¤•à¤°à¤¹à¤¿à¤¤ à¤µà¤¾à¤¹à¤¨à¤¾à¤²à¤¾ à¤ªà¤¾à¤¦à¤šà¤¾à¤°à¥€, à¤°à¤¸à¥à¤¤à¤¾ à¤šà¤¿à¤¨à¥à¤¹à¥‡ à¤†à¤£à¤¿ à¤…à¤¡à¤¥à¤³à¥‡ à¤“à¤³à¤–à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤•à¥‹à¤£à¤¤à¥‡ à¤¤à¤‚à¤¤à¥à¤°à¤œà¥à¤žà¤¾à¤¨ à¤®à¤¦à¤¤ à¤•à¤°à¤¤à¥‡?",
+      "question_text_hi": "à¤šà¤¾à¤²à¤•à¤°à¤¹à¤¿à¤¤ à¤µà¤¾à¤¹à¤¨ à¤•à¥‹ à¤ªà¥ˆà¤¦à¤² à¤¯à¤¾à¤¤à¥à¤°à¤¿à¤¯à¥‹à¤‚, à¤¸à¤¡à¤¼à¤• à¤¸à¤‚à¤•à¥‡à¤¤à¥‹à¤‚ à¤”à¤° à¤¬à¤¾à¤§à¤¾à¤“à¤‚ à¤•à¤¾ à¤ªà¤¤à¤¾ à¤²à¤—à¤¾à¤¨à¥‡ à¤®à¥‡à¤‚ à¤•à¥Œà¤¨ à¤¸à¥€ à¤¤à¤•à¤¨à¥€à¤• à¤®à¤¦à¤¦ à¤•à¤°à¤¤à¥€ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Computer Vision combined with sensors like LiDAR and cameras",
+          "text_mr": "à¤•à¥…à¤®à¥‡à¤°à¤¾ à¤†à¤£à¤¿ LiDAR à¤¸à¥‡à¤¨à¥à¤¸à¤°à¥à¤¸à¤¸à¤¹ à¤•à¥‰à¤®à¥à¤ªà¥à¤¯à¥à¤Ÿà¤° à¤µà¥à¤¹à¤¿à¤œà¤¨",
+          "text_hi": "à¤•à¥ˆà¤®à¤°à¥‡ à¤”à¤° LiDAR à¤¸à¥‡à¤‚à¤¸à¤° à¤•à¥‡ à¤¸à¤¾à¤¥ à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤µà¤¿à¤œà¤¼à¤¨"
+        },
+        {
+          "id": "opt_2",
+          "text": "FM Radio broadcast",
+          "text_mr": "à¤à¤«à¤à¤® à¤°à¥‡à¤¡à¤¿à¤“ à¤ªà¥à¤°à¤¸à¤¾à¤°à¤£",
+          "text_hi": "à¤à¤«à¤à¤® à¤°à¥‡à¤¡à¤¿à¤¯à¥‹ à¤ªà¥à¤°à¤¸à¤¾à¤°à¤£"
+        },
+        {
+          "id": "opt_3",
+          "text": "Standard chemical fuel combustion",
+          "text_mr": "à¤°à¤¾à¤¸à¤¾à¤¯à¤¨à¤¿à¤• à¤‡à¤‚à¤§à¤¨ à¤œà¥à¤µà¤²à¤¨",
+          "text_hi": "à¤°à¤¾à¤¸à¤¾à¤¯à¤¨à¤¿à¤• à¤ˆà¤‚à¤§à¤¨ à¤¦à¤¹à¤¨"
+        },
+        {
+          "id": "opt_4",
+          "text": "A mechanical speedometer",
+          "text_mr": "à¤®à¥‡à¤•à¥…à¤¨à¤¿à¤•à¤² à¤¸à¥à¤ªà¥€à¤¡à¥‹à¤®à¥€à¤Ÿà¤°",
+          "text_hi": "à¤®à¥ˆà¤•à¥‡à¤¨à¤¿à¤•à¤² à¤¸à¥à¤ªà¥€à¤¡à¥‹à¤®à¥€à¤Ÿà¤°"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 7,
+      "explanation": "Autonomous vehicles rely on computer vision neural networks to process real-time sensor streams from cameras and LiDAR.",
+      "is_published": true
+    },
+    {
+      "id": "q8",
+      "round_id": "round-1",
+      "question_text": "What is a \"Chatbot\"?",
+      "question_text_mr": "\"à¤šà¥…à¤Ÿà¤¬à¥‰à¤Ÿ\" (Chatbot) à¤®à¥à¤¹à¤£à¤œà¥‡ à¤•à¤¾à¤¯?",
+      "question_text_hi": "\"à¤šà¥ˆà¤Ÿà¤¬à¥‰à¤Ÿ\" (Chatbot) à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "An AI computer program designed to simulate conversation with human users",
+          "text_mr": "à¤®à¤¾à¤¨à¤µà¥€ à¤µà¤¾à¤ªà¤°à¤•à¤°à¥à¤¤à¥à¤¯à¤¾à¤‚à¤¶à¥€ à¤®à¤œà¤•à¥‚à¤° à¤•à¤¿à¤‚à¤µà¤¾ à¤†à¤µà¤¾à¤œà¤¾à¤¦à¥à¤µà¤¾à¤°à¥‡ à¤¸à¤‚à¤µà¤¾à¤¦ à¤¸à¤¾à¤§à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤¡à¤¿à¤à¤¾à¤‡à¤¨ à¤•à¥‡à¤²à¥‡à¤²à¤¾ AI à¤ªà¥à¤°à¥‹à¤—à¥à¤°à¤¾à¤®",
+          "text_hi": "à¤®à¤¾à¤¨à¤µ à¤‰à¤ªà¤¯à¥‹à¤—à¤•à¤°à¥à¤¤à¤¾à¤“à¤‚ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¬à¤¾à¤¤à¤šà¥€à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¡à¤¿à¤œà¤¼à¤¾à¤‡à¤¨ à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤à¤• AI à¤ªà¥à¤°à¥‹à¤—à¥à¤°à¤¾à¤®"
+        },
+        {
+          "id": "opt_2",
+          "text": "A robot that physically sweeps the floor",
+          "text_mr": "à¤œà¤®à¥€à¤¨ à¤à¤¾à¤¡à¤£à¤¾à¤°à¤¾ à¤®à¥‡à¤•à¥…à¤¨à¤¿à¤•à¤² à¤°à¥‹à¤¬à¥‹à¤Ÿ",
+          "text_hi": "à¤«à¤°à¥à¤¶ à¤¸à¤¾à¤« à¤•à¤°à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤°à¥‹à¤¬à¥‹à¤Ÿ"
+        },
+        {
+          "id": "opt_3",
+          "text": "A type of computer mouse",
+          "text_mr": "à¤¸à¤‚à¤—à¤£à¤• à¤®à¤¾à¤Šà¤¸à¤šà¤¾ à¤à¤• à¤ªà¥à¤°à¤•à¤¾à¤°",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤®à¤¾à¤‰à¤¸ à¤•à¤¾ à¤à¤• à¤ªà¥à¤°à¤•à¤¾à¤°"
+        },
+        {
+          "id": "opt_4",
+          "text": "A video game joystick",
+          "text_mr": "à¤µà¥à¤¹à¤¿à¤¡à¤¿à¤“ à¤—à¥‡à¤® à¤œà¥‰à¤¯à¤¸à¥à¤Ÿà¤¿à¤•",
+          "text_hi": "à¤µà¥€à¤¡à¤¿à¤¯à¥‹ à¤—à¥‡à¤® à¤œà¥‰à¤¯à¤¸à¥à¤Ÿà¤¿à¤•"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 8,
+      "explanation": "A chatbot uses natural language processing to converse with users via text or speech.",
+      "is_published": true
+    },
+    {
+      "id": "q9",
+      "round_id": "round-1",
+      "question_text": "Why is it important to protect personal data when using online AI tools?",
+      "question_text_mr": "à¤‘à¤¨à¤²à¤¾à¤‡à¤¨ AI à¤¸à¤¾à¤§à¤¨à¥‡ à¤µà¤¾à¤ªà¤°à¤¤à¤¾à¤¨à¤¾ à¤µà¥ˆà¤¯à¤•à¥à¤¤à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€à¤šà¥‡ à¤°à¤•à¥à¤·à¤£ à¤•à¤°à¤£à¥‡ à¤•à¤¾ à¤®à¤¹à¤¤à¥à¤¤à¥à¤µà¤¾à¤šà¥‡ à¤†à¤¹à¥‡?",
+      "question_text_hi": "à¤‘à¤¨à¤²à¤¾à¤‡à¤¨ AI à¤Ÿà¥‚à¤²à¥à¤¸ à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¤¤à¥‡ à¤¸à¤®à¤¯ à¤µà¥à¤¯à¤•à¥à¤¤à¤¿à¤—à¤¤ à¤¡à¥‡à¤Ÿà¤¾ à¤•à¥€ à¤¸à¥à¤°à¤•à¥à¤·à¤¾ à¤•à¤°à¤¨à¤¾ à¤•à¥à¤¯à¥‹à¤‚ à¤®à¤¹à¤¤à¥à¤µà¤ªà¥‚à¤°à¥à¤£ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "To prevent identity theft, unauthorized tracking, and maintain digital safety",
+          "text_mr": "à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¸à¥à¤°à¤•à¥à¤·à¤¾ à¤°à¤¾à¤–à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤†à¤£à¤¿ à¤–à¤¾à¤œà¤—à¥€ à¤®à¤¾à¤¹à¤¿à¤¤à¥€à¤šà¤¾ à¤—à¥ˆà¤°à¤µà¤¾à¤ªà¤° à¤Ÿà¤¾à¤³à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€",
+          "text_hi": "à¤ªà¤¹à¤šà¤¾à¤¨ à¤•à¥€ à¤šà¥‹à¤°à¥€ à¤”à¤° à¤…à¤¨à¤§à¤¿à¤•à¥ƒà¤¤ à¤Ÿà¥à¤°à¥ˆà¤•à¤¿à¤‚à¤— à¤¸à¥‡ à¤¬à¤šà¤¨à¥‡ à¤¤à¤¥à¤¾ à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¸à¥à¤°à¤•à¥à¤·à¤¾ à¤¬à¤¨à¤¾à¤ à¤°à¤–à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤"
+        },
+        {
+          "id": "opt_2",
+          "text": "Because computers run out of storage if you type your name",
+          "text_mr": "à¤•à¤¾à¤°à¤£ à¤¨à¤¾à¤µ à¤Ÿà¤¾à¤ˆà¤ª à¤•à¥‡à¤²à¥à¤¯à¤¾à¤¨à¥‡ à¤•à¥‰à¤®à¥à¤ªà¥à¤¯à¥à¤Ÿà¤°à¤šà¥€ à¤®à¥‡à¤®à¤°à¥€ à¤¸à¤‚à¤ªà¤¤à¥‡",
+          "text_hi": "à¤•à¥à¤¯à¥‹à¤‚à¤•à¤¿ à¤¨à¤¾à¤® à¤²à¤¿à¤–à¤¨à¥‡ à¤¸à¥‡ à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤•à¥€ à¤®à¥‡à¤®à¥‹à¤°à¥€ à¤­à¤° à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆ"
+        },
+        {
+          "id": "opt_3",
+          "text": "It has no importance at all",
+          "text_mr": "à¤¤à¥à¤¯à¤¾à¤²à¤¾ à¤•à¤¾à¤¹à¥€à¤š à¤®à¤¹à¤¤à¥à¤¤à¥à¤µ à¤¨à¤¾à¤¹à¥€",
+          "text_hi": "à¤‡à¤¸à¤•à¤¾ à¤•à¥‹à¤ˆ à¤®à¤¹à¤¤à¥à¤µ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ"
+        },
+        {
+          "id": "opt_4",
+          "text": "To stop the computer screen from blinking",
+          "text_mr": "à¤¸à¤‚à¤—à¤£à¤• à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤¬à¤‚à¤¦ à¤ªà¤¡à¥‚ à¤¨à¤¯à¥‡ à¤®à¥à¤¹à¤£à¥‚à¤¨",
+          "text_hi": "à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤•à¥‹ à¤šà¤®à¤•à¤¨à¥‡ à¤¸à¥‡ à¤°à¥‹à¤•à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 9,
+      "explanation": "Safeguarding personal data protects users (especially minors) from profiling, scamming, and privacy breaches.",
+      "is_published": true
+    },
+    {
+      "id": "q10",
+      "round_id": "round-1",
+      "question_text": "Which term describes an AI model's tendency to produce false or invented information that sounds convincing?",
+      "question_text_mr": "AI à¤®à¥‰à¤¡à¥‡à¤²à¤¨à¥‡ à¤–à¤¾à¤¤à¥à¤°à¥€à¤¶à¥€à¤° à¤µà¤¾à¤Ÿà¤£à¤¾à¤°à¥€ à¤ªà¤°à¤‚à¤¤à¥ à¤–à¥‹à¤Ÿà¥€ à¤•à¤¿à¤‚à¤µà¤¾ à¤•à¤¾à¤²à¥à¤ªà¤¨à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£ à¤•à¤°à¤£à¥à¤¯à¤¾à¤šà¥à¤¯à¤¾ à¤ªà¥à¤°à¤µà¥ƒà¤¤à¥à¤¤à¥€à¤²à¤¾ à¤•à¤¾à¤¯ à¤®à¥à¤¹à¤£à¤¤à¤¾à¤¤?",
+      "question_text_hi": "AI à¤®à¥‰à¤¡à¤² à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤à¤¸à¥€ à¤…à¤¸à¤¤à¥à¤¯ à¤¯à¤¾ à¤®à¤¨à¤—à¤¢à¤¼à¤‚à¤¤ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤‰à¤¤à¥à¤ªà¤¨à¥à¤¨ à¤•à¤°à¤¨à¥‡ à¤•à¥€ à¤ªà¥à¤°à¤µà¥ƒà¤¤à¥à¤¤à¤¿ à¤•à¥‹ à¤•à¥à¤¯à¤¾ à¤•à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚ à¤œà¥‹ à¤¸à¥à¤¨à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¸à¤š à¤²à¤—à¤¤à¥€ à¤¹à¥ˆ?",
+      "question_type": "single",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "AI Hallucination",
+          "text_mr": "AI à¤¹à¥‡à¤²à¥à¤¸à¤¿à¤¨à¥‡à¤¶à¤¨ (à¤­à¥à¤°à¤® à¤¨à¤¿à¤°à¥à¤®à¤¿à¤¤à¥€)",
+          "text_hi": "AI à¤®à¤¤à¤¿à¤­à¥à¤°à¤® (AI Hallucination)"
+        },
+        {
+          "id": "opt_2",
+          "text": "Overclocking",
+          "text_mr": "à¤“à¤µà¥à¤¹à¤°à¤•à¥à¤²à¥‰à¤•à¤¿à¤‚à¤—",
+          "text_hi": "à¤“à¤µà¤°à¤•à¥à¤²à¥‰à¤•à¤¿à¤‚à¤—"
+        },
+        {
+          "id": "opt_3",
+          "text": "Screen tearing",
+          "text_mr": "à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤Ÿà¥€à¤…à¤°à¤¿à¤‚à¤—",
+          "text_hi": "à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤Ÿà¤¿à¤¯à¤°à¤¿à¤‚à¤—"
+        },
+        {
+          "id": "opt_4",
+          "text": "Bandwidth throttling",
+          "text_mr": "à¤¬à¤à¤¡à¤µà¤¿à¤¡à¥à¤¥ à¤¥à¥à¤°à¥‰à¤Ÿà¤²à¤¿à¤‚à¤—",
+          "text_hi": "à¤¬à¥ˆà¤‚à¤¡à¤µà¤¿à¤¡à¥à¤¥ à¤¥à¥à¤°à¥‰à¤Ÿà¤²à¤¿à¤‚à¤—"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "marks": 3,
+      "display_order": 10,
+      "explanation": "AI Hallucination refers to instances where a generative model outputs plausible-sounding facts that are entirely fictitious or inaccurate.",
+      "is_published": true
+    },
+    {
+      "round_id": "round-1",
+      "display_order": 99,
+      "marks": 3,
+      "is_published": true,
+      "question_text": "Test AI Question?",
+      "question_text_mr": "चाचणी प्रश्न?",
+      "question_text_hi": "परीक्षण प्रश्न?",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Option A"
+        },
+        {
+          "id": "opt_2",
+          "text": "Option B"
+        },
+        {
+          "id": "opt_3",
+          "text": "Option C"
+        },
+        {
+          "id": "opt_4",
+          "text": "Option D"
+        }
+      ],
+      "correct_answer": [
+        "opt_1"
+      ],
+      "explanation": "Test rationale",
+      "id": "q-1796116242185"
+    }
+  ],
+  "quizAttempts": [],
+  "students": [
+    {
+      "user_id": "97a464d3-5772-41c4-b9e1-d204a834b038",
+      "full_name": "Vishwadeep Chavan",
+      "school_id": "1e40eb90-b487-42de-b646-4dcdd9fcfb9a",
+      "school_name": "Adarsh English Medium School, Satana",
+      "standard": "9",
+      "village_or_town": "Satana",
+      "parent_name": "khushal",
+      "parent_contact": "+917058790153",
+      "email": "",
+      "preferred_language": "mr",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-12-20T10:06:53.691Z",
+      "rules_accepted_at": "2026-12-20T10:06:53.691Z",
+      "registration_status": "active",
+      "id": "student-1797761213697",
+      "registration_number": "AIS-2026-9008",
+      "created_at": "2026-12-20T10:06:53.697Z",
+      "updated_at": "2026-12-20T10:06:53.697Z"
+    },
+    {
+      "user_id": "70ed4477-ca4c-47dc-9805-d97c89b8bea3",
+      "full_name": "Lallit Khare",
+      "school_id": "a90614b9-51b7-4ca2-8ef6-7582bee02b0e",
+      "school_name": "Jijamata Girls High School, Satana",
+      "standard": "10",
+      "village_or_town": "Satana",
+      "parent_name": "Arise",
+      "parent_contact": "7387293564",
+      "email": "",
+      "preferred_language": "en",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-12-09T10:25:07.611Z",
+      "rules_accepted_at": "2026-12-09T10:25:07.611Z",
+      "registration_status": "active",
+      "id": "student-1796811907614",
+      "registration_number": "AIS-2026-10007",
+      "created_at": "2026-12-09T10:25:07.614Z",
+      "updated_at": "2026-12-09T10:25:07.614Z"
+    },
+    {
+      "user_id": "user-1795697171748",
+      "full_name": "Rahul Ahire",
+      "school_id": "b85349b4-847d-472e-b66f-8bb4a548fbf0",
+      "school_name": "Janata Vidyalaya (V.P.N.), Satana",
+      "standard": "10",
+      "village_or_town": "Satana",
+      "parent_name": "Vishwadeep Chavan",
+      "parent_contact": "7058790153",
+      "preferred_language": "mr",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-26T12:46:11.748Z",
+      "rules_accepted_at": "2026-11-26T12:46:11.748Z",
+      "registration_status": "active",
+      "id": "student-1795697171752",
+      "registration_number": "AIS-2026-10006",
+      "created_at": "2026-11-26T12:46:11.752Z",
+      "updated_at": "2026-11-26T12:46:11.752Z"
+    },
+    {
+      "id": "student-1",
+      "registration_number": "AIS-2026-1001",
+      "user_id": "user-student-1",
+      "full_name": "Tanmay Rahul Ahire",
+      "school_id": "school-1",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "village_or_town": "Satana",
+      "parent_name": "Rahul K. Ahire",
+      "parent_contact": "+91 98220 54321",
+      "preferred_language": "mr",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-01T08:00:00.000Z",
+      "rules_accepted_at": "2026-11-01T08:00:00.000Z",
+      "registration_status": "active",
+      "created_at": "2026-11-01T08:00:00.000Z",
+      "updated_at": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "student-2",
+      "registration_number": "AIS-2026-9002",
+      "user_id": "user-student-2",
+      "full_name": "Pranjal Sachin More",
+      "school_id": "school-2",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "village_or_town": "Satana",
+      "parent_name": "Sachin D. More",
+      "parent_contact": "+91 98223 99887",
+      "preferred_language": "en",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-01T08:30:00.000Z",
+      "rules_accepted_at": "2026-11-01T08:30:00.000Z",
+      "registration_status": "active",
+      "created_at": "2026-11-01T08:30:00.000Z",
+      "updated_at": "2026-11-01T08:30:00.000Z"
+    },
+    {
+      "id": "student-3",
+      "registration_number": "AIS-2026-8003",
+      "user_id": "user-student-3",
+      "full_name": "Aarav Vilas Sonawane",
+      "school_id": "school-3",
+      "school_name": "Baglan Education Society's Nutan Madhyamik Vidyalaya",
+      "standard": "8",
+      "village_or_town": "Satana",
+      "parent_name": "Vilas B. Sonawane",
+      "parent_contact": "+91 94231 66554",
+      "preferred_language": "mr",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-01T09:00:00.000Z",
+      "rules_accepted_at": "2026-11-01T09:00:00.000Z",
+      "registration_status": "active",
+      "created_at": "2026-11-01T09:00:00.000Z",
+      "updated_at": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "student-4",
+      "registration_number": "AIS-2026-1004",
+      "user_id": "user-student-4",
+      "full_name": "Shreya Nitin Bhamare",
+      "school_id": "school-1",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "village_or_town": "Satana",
+      "parent_name": "Nitin M. Bhamare",
+      "parent_contact": "+91 98224 11224",
+      "preferred_language": "mr",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-01T09:15:00.000Z",
+      "rules_accepted_at": "2026-11-01T09:15:00.000Z",
+      "registration_status": "active",
+      "created_at": "2026-11-01T09:15:00.000Z",
+      "updated_at": "2026-11-01T09:15:00.000Z"
+    },
+    {
+      "id": "student-5",
+      "registration_number": "AIS-2026-9005",
+      "user_id": "user-student-5",
+      "full_name": "Rohan Sunil Jadhav",
+      "school_id": "school-4",
+      "school_name": "Mahatma Gandhi Vidyamandir's Secondary High School",
+      "standard": "9",
+      "village_or_town": "Nampur",
+      "parent_name": "Sunil G. Jadhav",
+      "parent_contact": "+91 94222 77112",
+      "preferred_language": "hi",
+      "guardian_consent_status": true,
+      "guardian_consent_date": "2026-11-01T09:40:00.000Z",
+      "rules_accepted_at": "2026-11-01T09:40:00.000Z",
+      "registration_status": "active",
+      "created_at": "2026-11-01T09:40:00.000Z",
+      "updated_at": "2026-11-01T09:40:00.000Z"
+    }
+  ],
+  "imageSubmissions": [
+    {
+      "id": "img-sub-1",
+      "student_id": "student-1",
+      "student_name": "Tanmay Rahul Ahire",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "round_id": "round-2",
+      "title": "Smart Solar Irrigation & Drone Sentinel in Satana Vineyards",
+      "description": "An AI-powered autonomous drone monitoring grape vine health with solar water pumps under the Sahyadri mountains.",
+      "prompt_text": "A cinematic, photorealistic visual of a solar-powered agricultural drone hovering gently over lush grape vineyards in rural Maharashtra at sunrise, with a young Indian student and farmer reviewing holographic crop sensor metrics on a tablet, Sahyadri hills in distance, warm lighting, 8k resolution, National Geographic style.",
+      "ai_tool": "Microsoft Bing Image Creator (DALL-E 3)",
+      "creative_idea": "I wanted to imagine our local Baglan vineyards combining indigenous drip farming with precision AI vision to prevent powdery mildew before grape clusters are damaged.",
+      "image_url": "https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=1200&q=80",
+      "submission_status": "under_review",
+      "declaration_accepted": true,
+      "submitted_at": "2026-12-28T14:20:00.000Z",
+      "score": 46,
+      "judge_feedback": "Exceptional visual concept and highly relevant to the agricultural reality of Baglan taluka. Thoughtful prompt crafting."
+    }
+  ],
+  "conceptSubmissions": [
+    {
+      "id": "concept-sub-1",
+      "student_id": "student-1",
+      "student_name": "Tanmay Rahul Ahire",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "round_id": "round-3",
+      "project_title": "KandaMitra AI: Smart Onion Storage Fungal Detection System for Rural Farmers",
+      "problem_statement": "In Satana and Baglan taluka, onion is the primary cash crop. However, up to 30-40% of stored onions rot in traditional chawls (storage sheds) due to internal black mold and humidity before reaching Lasalgaon or Satana APMC markets, causing massive financial losses.",
+      "target_community": "Small and marginal onion farmers, farmer producer organizations (FPOs), and agricultural cooperative societies in Nashik district.",
+      "proposed_solution": "A low-cost IoT sensor array (temperature, humidity, ethylene gas emission) combined with a tiny Edge AI camera that detects micro-spoilage gas signatures and early visual discoloration, alerting the farmer via automated SMS and voice calls in Marathi.",
+      "methodology": "1. Data Collection: Gather thermal and standard photographs of healthy vs decaying onions across 30 days.\n2. Machine Learning: Train a lightweight MobileNet model running on an affordable micro-controller.\n3. Farmer Interface: Simple color-coded LED indicator (Green = Safe, Amber = Ventilate, Red = Early Spoilage) plus automated Marathi IVR alerts.",
+      "required_data": "1,500 labeled photos of onion varieties (Fursungi, Gavran) across healthy and rotting stages, alongside air quality humidity logs.",
+      "expected_impact": "Reduces post-harvest storage losses by an estimated 25%, saving up to â‚¹40,000 per small storage shed per season.",
+      "responsible_ai_notes": "System runs 100% offline at the storage shed without uploading private farmer images. No biometric or sensitive financial data is ever collected.",
+      "feasibility_notes": "Components can be built with locally available sensors costing under â‚¹2,500, making it accessible to rural farmers.",
+      "attachment_url": "",
+      "declaration_accepted": true,
+      "submission_status": "under_review",
+      "submitted_at": "2027-01-09T16:45:00.000Z",
+      "score": 92,
+      "judge_feedback": "Outstanding community relevance, precise problem understanding, and sensible edge-AI architecture for rural conditions."
+    }
+  ],
+  "evaluations": [],
+  "results": [
+    {
+      "id": "res-1",
+      "student_id": "student-1",
+      "student_name": "Tanmay Rahul Ahire",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "round_number": 1,
+      "score": 27,
+      "max_score": 30,
+      "rank": 1,
+      "award": "District Qualifier & Grade A+",
+      "result_status": "published",
+      "published_at": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "res-2",
+      "student_id": "student-2",
+      "student_name": "Pranjal Sachin More",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "round_number": 1,
+      "score": 24,
+      "max_score": 30,
+      "rank": 2,
+      "award": "District Qualifier & Grade A",
+      "result_status": "published",
+      "published_at": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "res-3",
+      "student_id": "student-3",
+      "student_name": "Aarav Vilas Sonawane",
+      "school_name": "Baglan Education Society's Nutan Madhyamik Vidyalaya",
+      "standard": "8",
+      "round_number": 1,
+      "score": 24,
+      "max_score": 30,
+      "rank": 3,
+      "award": "Standard 8 Topper & District Qualifier",
+      "result_status": "published",
+      "published_at": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "res-4",
+      "student_id": "student-4",
+      "student_name": "Shreya Nitin Bhamare",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "round_number": 1,
+      "score": 21,
+      "max_score": 30,
+      "rank": 4,
+      "award": "Qualified for Round 2",
+      "result_status": "published",
+      "published_at": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "res-5",
+      "student_id": "student-5",
+      "student_name": "Rohan Sunil Jadhav",
+      "school_name": "Mahatma Gandhi Vidyamandir's Secondary High School",
+      "standard": "9",
+      "round_number": 1,
+      "score": 21,
+      "max_score": 30,
+      "rank": 5,
+      "award": "Qualified for Round 2",
+      "result_status": "published",
+      "published_at": "2026-12-22T10:00:00.000Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Official Launch of AI Institute Satana Interschool AI Competition 2026â€“27",
+      "title_mr": "à¤à¤†à¤¯ à¤‡à¤¨à¥à¤¸à¥à¤Ÿà¤¿à¤Ÿà¥à¤¯à¥‚à¤Ÿ à¤¸à¤Ÿà¤¾à¤£à¤¾ à¤†à¤‚à¤¤à¤°à¤¶à¤¾à¤²à¥‡à¤¯ AI à¤¸à¥à¤ªà¤°à¥à¤§à¤¾ à¥¨à¥¦à¥¨à¥¬â€“à¥¨à¥­ à¤šà¤¾ à¤…à¤§à¤¿à¤•à¥ƒà¤¤ à¤ªà¥à¤°à¤¾à¤°à¤‚à¤­",
+      "title_hi": "à¤à¤†à¤ˆ à¤‡à¤‚à¤¸à¥à¤Ÿà¥€à¤Ÿà¥à¤¯à¥‚à¤Ÿ à¤¸à¤Ÿà¤¾à¤£à¤¾ à¤‡à¤‚à¤Ÿà¤°à¤¸à¥à¤•à¥‚à¤² AI à¤ªà¥à¤°à¤¤à¤¿à¤¯à¥‹à¤—à¤¿à¤¤à¤¾ 2026â€“27 à¤•à¤¾ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¶à¥à¤­à¤¾à¤°à¤‚à¤­",
+      "content": "We welcome students of Standards 8, 9, and 10 from all recognized schools in Satana, Baglan, and Nashik district to register. Registration is completely free. Please ensure guardian consent is verified during registration.",
+      "content_mr": "à¤¸à¤Ÿà¤¾à¤£à¤¾, à¤¬à¤¾à¤—à¤²à¤¾à¤£ à¤†à¤£à¤¿ à¤¨à¤¾à¤¶à¤¿à¤• à¤œà¤¿à¤²à¥à¤¹à¥à¤¯à¤¾à¤¤à¥€à¤² à¤¸à¤°à¥à¤µ à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤¾à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤¶à¤¾à¤³à¤¾à¤‚à¤®à¤§à¥€à¤² à¤‡à¤¯à¤¤à¥à¤¤à¤¾ à¥® à¤µà¥€, à¥¯ à¤µà¥€ à¤µ à¥§à¥¦ à¤µà¥€à¤šà¥à¤¯à¤¾ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥à¤¯à¤¾à¤‚à¤šà¥‡ à¤¹à¤¾à¤°à¥à¤¦à¤¿à¤• à¤¸à¥à¤µà¤¾à¤—à¤¤. à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤µà¤¿à¤¨à¤¾à¤®à¥‚à¤²à¥à¤¯ à¤†à¤¹à¥‡. à¤•à¥ƒà¤ªà¤¯à¤¾ à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤•à¤°à¤¤à¤¾à¤¨à¤¾ à¤ªà¤¾à¤²à¤•à¤¾à¤‚à¤šà¥€ à¤¸à¤‚à¤®à¤¤à¥€ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤•à¤°à¤¾.",
+      "content_hi": "à¤¸à¤Ÿà¤¾à¤£à¤¾, à¤¬à¤¾à¤—à¤²à¤¾à¤£ à¤”à¤° à¤¨à¤¾à¤¸à¤¿à¤• à¤œà¤¿à¤²à¥‡ à¤•à¥‡ à¤¸à¤­à¥€ à¤®à¤¾à¤¨à¥à¤¯à¤¤à¤¾ à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤²à¤¯à¥‹à¤‚ à¤•à¥‡ à¤•à¤•à¥à¤·à¤¾ 8à¤µà¥€à¤‚, 9à¤µà¥€à¤‚ à¤”à¤° 10à¤µà¥€à¤‚ à¤•à¥‡ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¤¿à¤¯à¥‹à¤‚ à¤•à¤¾ à¤¸à¥à¤µà¤¾à¤—à¤¤ à¤¹à¥ˆà¥¤ à¤ªà¤‚à¤œà¥€à¤•à¤°à¤£ à¤¨à¤¿à¤ƒà¤¶à¥à¤²à¥à¤• à¤¹à¥ˆà¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤ªà¤‚à¤œà¥€à¤•à¤°à¤£ à¤•à¥‡ à¤¦à¥Œà¤°à¤¾à¤¨ à¤…à¤­à¤¿à¤­à¤¾à¤µà¤• à¤•à¥€ à¤¸à¤¹à¤®à¤¤à¤¿ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤•à¤°à¥‡à¤‚à¥¤",
+      "priority": "important",
+      "publication_status": "published",
+      "published_at": "2026-11-01T09:00:00.000Z",
+      "created_at": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "ann-2",
+      "title": "Round 1 General AI Quiz Syllabus and Guidelines Released",
+      "title_mr": "à¤«à¥‡à¤°à¥€ à¥§ à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ AI à¤•à¥à¤µà¤¿à¤ à¤…à¤­à¥à¤¯à¤¾à¤¸à¤•à¥à¤°à¤® à¤†à¤£à¤¿ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤• à¤¤à¤¤à¥à¤¤à¥à¤µà¥‡ à¤œà¤¾à¤¹à¥€à¤°",
+      "title_hi": "à¤šà¤°à¤£ 1 à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ AI à¤•à¥à¤µà¤¿à¤œà¤¼ à¤•à¤¾ à¤ªà¤¾à¤ à¥à¤¯à¤•à¥à¤°à¤® à¤à¤µà¤‚ à¤¦à¤¿à¤¶à¤¾à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶ à¤œà¤¾à¤°à¥€",
+      "content": "The 15-minute General AI Quiz covers fundamental concepts of computer reasoning, machine learning awareness, computer vision, and AI ethics. Sample questions are available under the Competition Rounds section.",
+      "content_mr": "à¥§à¥« à¤®à¤¿à¤¨à¤¿à¤Ÿà¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ AI à¤•à¥à¤µà¤¿à¤à¤®à¤§à¥à¤¯à¥‡ à¤¸à¤‚à¤—à¤£à¤• à¤¤à¤°à¥à¤•à¤¶à¤¾à¤¸à¥à¤¤à¥à¤°, à¤®à¤¶à¥€à¤¨ à¤²à¤°à¥à¤¨à¤¿à¤‚à¤—, à¤•à¥‰à¤®à¥à¤ªà¥à¤¯à¥à¤Ÿà¤° à¤µà¥à¤¹à¤¿à¤œà¤¨ à¤†à¤£à¤¿ AI à¤¨à¥€à¤¤à¤¿à¤®à¤¤à¥à¤¤à¤¾ à¤¯à¤¾à¤µà¤°à¥€à¤² à¤®à¥‚à¤²à¤­à¥‚à¤¤ à¤ªà¥à¤°à¤¶à¥à¤¨à¤¾à¤‚à¤šà¤¾ à¤¸à¤®à¤¾à¤µà¥‡à¤¶ à¤…à¤¸à¥‡à¤². à¤¨à¤®à¥à¤¨à¤¾ à¤ªà¥à¤°à¤¶à¥à¤¨ à¤¸à¥à¤ªà¤°à¥à¤§à¥‡à¤šà¥à¤¯à¤¾ à¤Ÿà¤ªà¥à¤ªà¥à¤¯à¤¾à¤¤ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤†à¤¹à¥‡à¤¤.",
+      "content_hi": "15 à¤®à¤¿à¤¨à¤Ÿ à¤•à¥€ à¤¸à¤¾à¤®à¤¾à¤¨à¥à¤¯ AI à¤•à¥à¤µà¤¿à¤œà¤¼ à¤®à¥‡à¤‚ à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤°à¥€à¤œà¤¨à¤¿à¤‚à¤—, à¤®à¤¶à¥€à¤¨ à¤²à¤°à¥à¤¨à¤¿à¤‚à¤—, à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤µà¤¿à¤œà¤¼à¤¨ à¤”à¤° AI à¤¨à¥ˆà¤¤à¤¿à¤•à¤¤à¤¾ à¤•à¥€ à¤¬à¥à¤¨à¤¿à¤¯à¤¾à¤¦à¥€ à¤¸à¤®à¤ à¤•à¤¾ à¤®à¥‚à¤²à¥à¤¯à¤¾à¤‚à¤•à¤¨ à¤¹à¥‹à¤—à¤¾à¥¤ à¤¨à¤®à¥‚à¤¨à¤¾ à¤ªà¥à¤°à¤¶à¥à¤¨ à¤ªà¥à¤°à¤¤à¤¿à¤¯à¥‹à¤—à¤¿à¤¤à¤¾ à¤šà¤°à¤£ à¤…à¤¨à¥à¤­à¤¾à¤— à¤®à¥‡à¤‚ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥ˆà¤‚à¥¤",
+      "priority": "normal",
+      "related_round_id": "round-1",
+      "publication_status": "published",
+      "published_at": "2026-11-01T10:00:00.000Z",
+      "created_at": "2026-11-01T10:00:00.000Z"
+    }
+  ],
+  "certificates": [
+    {
+      "student_id": "student-2",
+      "student_name": "Pranjal Sachin More",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "certificate_type": "round_1_qualifier",
+      "title": "Certificate of Excellence — Round 1 Qualifier",
+      "description": "Awarded for outstanding achievement in the General AI Quiz 2026–27.",
+      "id": "cert-1797757316969",
+      "certificate_number": "AIS-CERT-2026-0005",
+      "issued_at": "2026-12-20T09:01:56.969Z",
+      "verification_status": "valid"
+    },
+    {
+      "student_id": "student-2",
+      "student_name": "Pranjal Sachin More",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "certificate_type": "round_1_qualifier",
+      "title": "Certificate of Excellence — Round 1 Qualifier",
+      "description": "Awarded for outstanding achievement in the General AI Quiz 2026–27.",
+      "id": "cert-1797757315941",
+      "certificate_number": "AIS-CERT-2026-0004",
+      "issued_at": "2026-12-20T09:01:55.941Z",
+      "verification_status": "valid"
+    },
+    {
+      "student_id": "student-2",
+      "student_name": "Pranjal Sachin More",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "certificate_type": "round_1_qualifier",
+      "title": "Certificate of Excellence — Round 1 Qualifier",
+      "description": "Awarded for outstanding achievement in the General AI Quiz 2026–27.",
+      "id": "cert-1796812041677",
+      "certificate_number": "AIS-CERT-2026-0003",
+      "issued_at": "2026-12-09T10:27:21.677Z",
+      "verification_status": "valid"
+    },
+    {
+      "student_id": "student-2",
+      "student_name": "Pranjal Sachin More",
+      "school_name": "Jijamata English Medium School & Jr College, Satana",
+      "standard": "9",
+      "certificate_type": "round_1_qualifier",
+      "title": "Certificate of Excellence — Round 1 Qualifier",
+      "description": "Awarded for outstanding achievement in the General AI Quiz 2026–27.",
+      "id": "cert-1796115375614",
+      "certificate_number": "AIS-CERT-2026-0002",
+      "issued_at": "2026-12-01T08:56:15.614Z",
+      "verification_status": "valid"
+    },
+    {
+      "id": "cert-1",
+      "certificate_number": "AIS-CERT-2026-1001",
+      "student_id": "student-1",
+      "student_name": "Tanmay Rahul Ahire",
+      "school_name": "Maratha Vidya Prasarak Samaj's High School, Satana",
+      "standard": "10",
+      "certificate_type": "round_1_qualifier",
+      "title": "Certificate of Excellence â€” Round 1 Qualifier",
+      "description": "Awarded for outstanding achievement in the General AI Quiz of AI Institute Satana Interschool AI Competition 2026â€“27.",
+      "issued_at": "2026-12-22T12:00:00.000Z",
+      "verification_status": "valid"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1797761213702",
+      "actor_user_id": "97a464d3-5772-41c4-b9e1-d204a834b038",
+      "actor_name": "Vishwadeep Chavan",
+      "actor_role": "student",
+      "action": "STUDENT_REGISTRATION",
+      "entity_type": "student",
+      "entity_id": "student-1797761213697",
+      "details": "Student registered: Vishwadeep Chavan (AIS-2026-9008)",
+      "timestamp": "2026-12-20T10:06:53.702Z"
+    },
+    {
+      "id": "log-1797757316991",
+      "actor_user_id": "user-admin",
+      "actor_name": "Admin",
+      "actor_role": "admin",
+      "action": "ISSUE_CERTIFICATE",
+      "entity_type": "certificate",
+      "entity_id": "cert-1797757316969",
+      "details": "Issued AIS-CERT-2026-0005 to Pranjal Sachin More",
+      "timestamp": "2026-12-20T09:01:56.991Z"
+    },
+    {
+      "id": "log-1797757315944",
+      "actor_user_id": "user-admin",
+      "actor_name": "Admin",
+      "actor_role": "admin",
+      "action": "ISSUE_CERTIFICATE",
+      "entity_type": "certificate",
+      "entity_id": "cert-1797757315941",
+      "details": "Issued AIS-CERT-2026-0004 to Pranjal Sachin More",
+      "timestamp": "2026-12-20T09:01:55.944Z"
+    },
+    {
+      "id": "log-1797754383085",
+      "actor_user_id": "user-system",
+      "actor_name": "Shri.R.K.Patil",
+      "actor_role": "coordinator",
+      "action": "REGISTER_SCHOOL",
+      "entity_type": "school",
+      "entity_id": "school-1797754383071",
+      "details": "School registered: Maratha High School , Satana",
+      "timestamp": "2026-12-20T08:13:03.085Z"
+    },
+    {
+      "id": "log-1796812041682",
+      "actor_user_id": "user-admin",
+      "actor_name": "Admin",
+      "actor_role": "admin",
+      "action": "ISSUE_CERTIFICATE",
+      "entity_type": "certificate",
+      "entity_id": "cert-1796812041677",
+      "details": "Issued AIS-CERT-2026-0003 to Pranjal Sachin More",
+      "timestamp": "2026-12-09T10:27:21.682Z"
+    },
+    {
+      "id": "log-1796811907620",
+      "actor_user_id": "70ed4477-ca4c-47dc-9805-d97c89b8bea3",
+      "actor_name": "Lallit Khare",
+      "actor_role": "student",
+      "action": "STUDENT_REGISTRATION",
+      "entity_type": "student",
+      "entity_id": "student-1796811907614",
+      "details": "Student registered: Lallit Khare (AIS-2026-10007)",
+      "timestamp": "2026-12-09T10:25:07.620Z"
+    },
+    {
+      "id": "log-1796116242185",
+      "actor_user_id": "user-admin",
+      "actor_name": "Admin",
+      "actor_role": "admin",
+      "action": "CREATE_QUESTION",
+      "entity_type": "quiz_question",
+      "entity_id": "q-1796116242185",
+      "details": "Question: Test AI Question?...",
+      "timestamp": "2026-12-01T09:10:42.185Z"
+    },
+    {
+      "id": "log-1796115375617",
+      "actor_user_id": "user-admin",
+      "actor_name": "Admin",
+      "actor_role": "admin",
+      "action": "ISSUE_CERTIFICATE",
+      "entity_type": "certificate",
+      "entity_id": "cert-1796115375614",
+      "details": "Issued AIS-CERT-2026-0002 to Pranjal Sachin More",
+      "timestamp": "2026-12-01T08:56:15.617Z"
+    },
+    {
+      "id": "log-1795697171758",
+      "actor_user_id": "user-1795697171748",
+      "actor_name": "Rahul Ahire",
+      "actor_role": "student",
+      "action": "STUDENT_REGISTRATION",
+      "entity_type": "student",
+      "entity_id": "student-1795697171752",
+      "details": "Student registered: Rahul Ahire (AIS-2026-10006)",
+      "timestamp": "2026-11-26T12:46:11.758Z"
+    },
+    {
+      "id": "log-1795695570757",
+      "actor_user_id": "user-system",
+      "actor_name": "S. K. Patil",
+      "actor_role": "coordinator",
+      "action": "REGISTER_SCHOOL",
+      "entity_type": "school",
+      "entity_id": "school-1795695570753",
+      "details": "School registered: Adarsh Secondary School, Satana",
+      "timestamp": "2026-11-26T12:19:30.758Z"
+    },
+    {
+      "id": "log-1",
+      "actor_user_id": "user-admin",
+      "actor_name": "System Administrator",
+      "actor_role": "admin",
+      "action": "INITIALIZE_COMPETITION",
+      "entity_type": "competition_settings",
+      "entity_id": "satana-ai-comp-2026",
+      "details": "Competition schedule and 3 official rounds configured.",
+      "timestamp": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "log-2",
+      "actor_user_id": "user-admin",
+      "actor_name": "System Administrator",
+      "actor_role": "admin",
+      "action": "VERIFY_SCHOOL",
+      "entity_type": "school",
+      "entity_id": "school-1",
+      "details": "Approved Maratha Vidya Prasarak Samaj's High School, Satana.",
+      "timestamp": "2026-11-01T08:15:00.000Z"
+    }
+  ]
+}
