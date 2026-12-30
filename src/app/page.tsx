@@ -279,7 +279,7 @@ export default function HomePage() {
           <img
             src="/images/satana-competition-banner-4k.jpg"
             alt="Baglan Skill Development AI Competition 2026-27"
-            className="w-full h-auto object-contain max-h-[85vh] mx-auto transition duration-500 group-hover:scale-[1.008]"
+            className="w-full h-auto block transition duration-500 group-hover:scale-[1.008]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
           <div className="absolute inset-0 bg-slate-950/20 opacity-0 group-hover:opacity-100 transition flex items-center justify-center pointer-events-none">
