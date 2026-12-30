@@ -278,7 +278,7 @@ export default function HomePage() {
         >
           <img
             src="/images/satana-competition-banner-4k.jpg"
-            alt="Baglan Skill Development Competition 2026-27"
+            alt="Baglan Skill Development AI Competition 2026-27"
             className="w-full h-auto object-contain max-h-[85vh] mx-auto transition duration-500 group-hover:scale-[1.008]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -1511,7 +1511,7 @@ export default function HomePage() {
             <div className="overflow-y-auto p-4 flex-1 bg-slate-100 flex items-center justify-center">
               <img
                 src="/images/satana-competition-banner-4k.jpg"
-                alt="Baglan Skill Development Competition Official Banner"
+                alt="Baglan Skill Development AI Competition Official Banner"
                 className="w-full h-auto max-h-[85vh] object-contain rounded-xl shadow-lg border border-slate-200"
                 style={{ imageRendering: '-webkit-optimize-contrast' }}
               />
