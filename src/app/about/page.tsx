@@ -36,13 +36,19 @@ export default function AboutPage() {
       <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-8 space-y-4">
           <h2 className="text-2xl font-bold text-slate-900">
-            Our Vision for Semi-Urban and Rural Students
+            Our Vision – Empowering Rural India Through AI &amp; Technology
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            {t('aboutText')}
+            At AI Institute, Satana, our vision is to make quality technology education, Artificial Intelligence, and future-ready skills accessible to every student, regardless of their geographical or economic background.
           </p>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Satana and the surrounding Baglan taluka are celebrated agricultural heartlands of Maharashtra. By equipping students of Standards 8, 9, and 10 with practical AI fundamentals, we empower the next generation to apply smart computing to solve pressing local challenges — from water management to post-harvest crop protection and rural healthcare.
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            We aspire to transform rural and semi-urban students into confident innovators, skilled professionals, entrepreneurs, and responsible technology leaders by providing practical learning, industry-oriented training, and real-world problem-solving experiences.
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            We envision a future where students from small towns and villages are not just consumers of technology but become creators of innovation, using AI and emerging technologies to solve real-world challenges and contribute to the growth of their communities and the nation.
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Our ultimate goal is to bridge the rural-urban digital divide and build a generation that is skilled, innovative, employable, and ready to lead the future.
           </p>
           <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-blue-700 bg-blue-50 p-3 rounded-xl border border-blue-200 w-fit">
             <MapPin className="w-4 h-4 text-blue-600" />
